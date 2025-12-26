@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+}
+
+
+svg {
+    width: 100%;
+    filter: drop-shadow(0 0 0 rgba(247, 247, 247, 0.5)), drop-shadow(0 0 0 rgba(0, 0, 0, 0.9));
+
+}
+
+
+
+
+
+
+@keyframes moveUp {
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+
+/*Telas inicial junto a tela do smartphone*/
+
+#tela-01 {
+    transform: translateY(40px);
+
+    animation: moveUp 2s forwards 1s ease, moveFloat 6s infinite 3s ease;
+}
+
+#tela-02 {
+    transform: translateY(90px);
+
+    animation: moveUp 2s forwards .8s ease, moveFloat 6s infinite 2.8s ease;
+
+}
+
+#tela-03 {
+    transform: translateY(150px);
+
+    animation: moveUp 2s forwards .5s ease, moveFloat 6s infinite 2.5s ease;
+
+}
+
+
+
+
+
+/*Telas subirem para posição original*/
+@keyframes moveUp {
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/*Telas flutuam -15px no eixo y*/
+@keyframes moveFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}

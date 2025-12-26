@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+
+svg {
+    width: 100%;
+}
+
+
+#elipse-01 {
+    transform-origin: center center;
+
+    animation: elipse-1 15s ease-in-out .8s infinite;
+}
+
+#elipse-02 {
+    transform-origin: center center;
+
+    animation: elipse-2 15s ease-in-out .8s infinite;
+}
+
+#elipse-03 {
+    transform-origin: center center;
+
+    animation: elipse-3 15s ease-in-out .8s infinite;
+}
+
+#elipse-04 {
+    transform-origin: center center;
+
+    animation: elipse-4 15s ease-in-out .8s infinite;
+}
+
+/*Animaões Elipses*/
+@keyframes elipse-1 {
+    0% {
+        transform: rotateZ(225deg);
+    }
+
+    50% {
+
+        transform: rotateZ(0);
+    }
+
+    100% {
+
+        transform: rotateZ(225deg);
+    }
+}
+
+@keyframes elipse-2 {
+    0% {
+        transform: rotateZ(315deg);
+    }
+
+    50% {
+
+        transform: rotateZ(0);
+    }
+
+    100% {
+
+        transform: rotateZ(315deg);
+    }
+}
+
+@keyframes elipse-3 {
+    0% {
+        transform: rotateZ(360deg);
+    }
+
+    50% {
+
+        transform: rotateZ(0);
+    }
+
+    100% {
+
+        transform: rotateZ(360deg);
+    }
+}
+
+@keyframes elipse-4 {
+    0% {
+        transform: rotateZ(270deg);
+    }
+
+    50% {
+        transform: rotateZ(0);
+
+    }
+
+    100% {
+
+        transform: rotateZ(270deg);
+    }
+}
+
+/* Star animatiom */
+
+#star {
+    transform-origin: center center;
+
+    animation: rotateStar 5s linear infinite;
+}
+
+@keyframes rotateStar {
+
+    100% {
+        transform: rotateZ(-360deg);
+    }
+
+}

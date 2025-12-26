@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+
+svg {
+    width: 100%;
+    filter: drop-shadow(0 0 0 rgba(247, 247, 247, 0.5)), drop-shadow(0 0 0 rgba(0, 0, 0, 0.9));
+
+}
+
+
+
+#container {
+    display: flex;
+    flex-direction: column;
+}
+
+#xbox-x1,
+#xbox-x2,
+#xbox-b,
+#xbox-o {
+    fill-opacity: 0;
+    animation: fadeIn 5s forwards;
+
+    stroke-dashoffset: 0;
+    stroke-width: 1;
+}
+
+
+#vetor {
+    animation: fadeIn 5s ease 0s forwards;
+    fill-opacity: 0;
+    stroke-width: 0;
+
+
+}
+
+@keyframes fadeIn {
+
+    0% {
+        stroke-dasharray: 1 1000;
+        stroke-width: 1;
+
+    }
+
+    50% {
+        stroke-width: 1;
+        stroke-dasharray: 1000 1;
+        fill-opacity: 0;
+    }
+
+    100% {
+        fill-opacity: 1;
+
+    }
+
+
+
+}
+
+
+
+
+
+/*Efeito ao passar o mouse no container pai,todos retornam a sua pposicao original*/
+/* #tablet:hover {
+
+    #tela-01,
+    #tela-02,
+    #tela-03 {
+        transition: transform 0.8s ease;
+        transform: translateY(0);
+        cursor: pointer;
+    }
+} */
+
+/*deixando o retorno mais fluido*/
+/* #tela-01,
+#tela-02,
+#tela-03 {
+    transition: transform 0.8s ease;
+
+} */
+
+
+/*Movendo as telas flutantes para baixo, coladas com a tel do tablet*/
+/* #tela-01 {
+
+    transform: translateY(40px);
+
+}
+
+#tela-02 {
+
+    transform: translateY(90px);
+
+}
+
+#tela-03 {
+    transform: translateY(150px);
+
+} */
+
+
+
+
+@keyframes moveUp {
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes moveFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/*Bubble*/
+
+#tela-01 {
+    transform: translateY(40px);
+
+    animation: moveUp 2s forwards 1s ease, moveFloat 6s infinite ease-in-out 3s;
+}
+
+#tela-02 {
+    transform: translateY(90px);
+
+    animation: moveUp 2s forwards .8s ease, moveFloat 6s infinite ease-in-out 2s;
+
+}
+
+#tela-03 {
+    transform: translateY(150px);
+
+    animation: moveUp 2s forwards 0.5s ease, moveFloat 6s infinite ease-in-out 5s;
+
+}
+
+
+
+
+
+
+@keyframes moveUp {
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes moveFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/*Bubble*/
+
+.bubble {
+    animation-duration: 20s;
+    cursor: pointer;
+
+}
+
+.bubble>circle {
+    filter: drop-shadow(5ppx 5px 5px rgba(218, 15, 15, 0.808));
+
+}
+
+
+
+.bubble-1 {
+
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+.bubble-2 {
+
+    animation: bubbleAnimation 20s infinite 7s ease-in-out;
+}
+
+.bubble-3 {
+
+    animation: bubbleAnimation 20s infinite 8s ease-in-out;
+}
+
+.bubble-4 {
+
+    animation: bubbleAnimation 120s infinite 5s ease-in-out;
+}
+
+.bubble-5 {
+
+    animation: bubbleAnimation 20s infinite 5s ease-in-out;
+}
+
+.bubble-6 {
+
+    animation: bubbleAnimation 20s infinite 8s ease-in-out;
+}
+
+.bubble-7 {
+
+    animation: bubbleAnimation 20s infinite 9s ease-in-out;
+}
+
+.bubble-8 {
+
+    animation: bubbleAnimation 20s infinite 2s ease-in-out;
+}
+
+.bubble-9 {
+
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+.bubble-10 {
+
+    animation: bubbleAnimation 20s infinite 3s ease-in-out;
+}
+
+.bubble-11 {
+
+    animation: bubbleAnimation 20s infinite 5s ease-in-out;
+}
+
+.bubble-12 {
+
+    animation: bubbleAnimation 20s infinite 2s ease-in-out;
+}
+
+.bubble-13 {
+
+    animation: bubbleAnimation 20s infinite 5s ease-in-out;
+}
+
+.bubble-14 {
+
+    animation: bubbleAnimation 20s infinite 6s ease-in-out;
+}
+
+.bubble-15 {
+
+    animation: bubbleAnimation 20s infinite 8s ease-in-out;
+}
+
+.bubble-16 {
+
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+.bubble-17 {
+
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+.bubble-18 {
+
+    animation: bubbleAnimation 20s infinite 2s ease-in-out;
+}
+
+.bubble-19 {
+
+    animation: bubbleAnimation 20s infinite 3s ease-in-out;
+}
+
+.bubble-20 {
+
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+.bubble-21 {
+
+    animation: bubbleAnimation 20s infinite 4.5s ease-in-out;
+}
+
+.bubble-22 {
+
+    animation: bubbleAnimation 20s infinite 3s ease-in-out;
+}
+
+.bubble-23 {
+    animation: bubbleAnimation 20s infinite 4s ease-in-out;
+}
+
+
+@keyframes bubbleAnimation {
+    0% {
+        transform: translateX(0) translateY(0);
+    }
+
+    50% {
+        transform: translateY(30px);
+
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+}
+
+
+svg {
+    width: 100%;
+    filter: drop-shadow(0 0 0 rgba(247, 247, 247, 0.5)), drop-shadow(0 0 0 rgba(0, 0, 0, 0.9));
+
+}
+
+
+
+
+
+
+/*Efeito ao passar o mouse no container pai,todos retornam a sua pposicao original*/
+#smartphone:hover {
+
+    #tela-01,
+    #tela-02,
+    #tela-03 {
+        transition: transform 0.8s ease;
+        transform: translateY(0);
+        cursor: pointer;
+    }
+}
+
+/*deixando o retorno mais fluido*/
+#tela-01,
+#tela-02,
+#tela-03 {
+    transition: transform 0.8s ease;
+
+}
+
+
+/*Movendo as telas flutantes para baixo, coladas com a tel do tablet*/
+#tela-01 {
+
+    transform: translateY(40px);
+
+}
+
+#tela-02 {
+
+    transform: translateY(90px);
+
+}
+
+#tela-03 {
+    transform: translateY(150px);
+
+}
